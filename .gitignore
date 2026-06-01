@@ -1,0 +1,8 @@
+node_modules/
+venv/
+.venv/
+target/
+.mvn/
+temp_audio.wav
+uploads/*
+!.gitignore
